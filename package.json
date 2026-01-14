@@ -11,6 +11,9 @@
     "prism js",
     "jsx"
   ],
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
   "license": "MIT",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -26,12 +29,11 @@
     }
   },
   "peerDependencies": {
-    "@tiptap/core": "^2.0.0-beta.193",
-    "@tiptap/extension-code-block": "^2.0.0-beta.193"
+    "@tiptap/core": "^3.15.3",
+    "@tiptap/extension-code-block": "^3.15.3"
   },
   "dependencies": {
-    "hast-util-from-html": "1.0.0",
-    "prismjs": "^1.29.0"
+    "prismjs": "^1.30.0"
   },
   "repository": {
     "type": "git",

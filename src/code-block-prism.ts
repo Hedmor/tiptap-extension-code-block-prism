@@ -11,7 +11,7 @@ export const CodeBlockPrism = CodeBlock.extend<CodeBlockPrismOptions>({
     return {
       ...this.parent?.(),
       defaultLanguage: null,
-    }
+    } as CodeBlockPrismOptions
   },
 
   addProseMirrorPlugins() {
